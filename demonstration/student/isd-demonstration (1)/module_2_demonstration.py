@@ -54,13 +54,14 @@ def main():
     # into the lecture course defined above.  Print the message returned
     # from the enroll_student method.
     for student in students:
-        print(valid_lecture_course.enroll_student(student))
+        print(valid_lacture_course.enroll_student(student))
 
 
     #5. Using a loop, enroll the students from the students list above
     # into the lab course defined above.  Print hte message returned from 
     # the enroll_student method.
-
+    for student in students:
+        print()
 
 
 

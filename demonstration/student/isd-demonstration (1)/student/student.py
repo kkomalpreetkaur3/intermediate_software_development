@@ -4,12 +4,13 @@ __credits__ = ""
 
 import random
 from department.department import Department
-
-class Student:
+from patterns.singleton.singleton_student_manager import SingletonStudentManager
+from paterns.decorator.student_decoratable import StudentDecoratable
+class Student(StudentDecoratable):
     """
     Student class.  Represents a student in a school.
     """
-    def __init__(self, student_number: int, name: str, department: Department):
+    def __init__(self, name: str, department: Department):
         """
         Initializes a course object based on received arguments (if valid).
         args:
@@ -19,10 +20,7 @@ class Student:
         raises:
             ValueError: if any of the arguments are invalid.
         """
-        if isinstance(student_number, int):
-            self.__student_number = student_number
-        else:
-            raise ValueError("Student Number must be a whole number.")
+        self.__student_number = SingletonStudentManager().get_next_student_number()
 
         if len(name.strip()) > 0:
             self.__name = name

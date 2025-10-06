@@ -7,7 +7,9 @@ presented in Intermediate Software Development.
 Komalpreet Kaur
 
 ## Module
-This module focuses on the object-oriented approach to programming in Python.
+Module1 - This module focuses on the object-oriented approach to programming in Python.
+Module2 - Inheritance, Polymorphism
+Module3 - 
 
 ## Demonstration
 This will demonstrateshow to:
